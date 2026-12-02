@@ -1,0 +1,1 @@
+# Kura-Q3-vs-Q2-Filing-Check
